@@ -1,0 +1,14 @@
+body {
+    color: aqua;
+    background-color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+
+ul {
+    font-weight: bold;
+}
+li{ list-style-type: none; }
